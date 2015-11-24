@@ -1,1 +1,1 @@
-Welcome to the tagar wiki!
+h1. Welcome to the tagar wiki!
